@@ -1,9 +1,11 @@
-# Mid ❤️ Max Valentine Website V1.1.0
+# Valentine Mid ❤️ Max V1.2.0
 
 GitHub Pages ready.
 
-Files:
-- index.html
-- mid-max.jpg
+- ຮູບຄູ່ກອບຮູບຫົວໃຈ
+- ດີໄຊນ໌ Romantic ແບບ Responsive
+- ຕຸກກະຕາຫມີ Animation: ລອຍ, ໂບກມື, ກະພິບຕາ, ແຕະແລ້ວກະໂດດ
+- ຫົວໃຈລອຍ + ເອັບເຟັກຫົວໃຈເມື່ອກົດ
+- ຂໍ້ຄວາມເວັບເປັນພາສາລາວ
 
-Upload both files to the repository root, then enable GitHub Pages from the main branch / root.
+Upload `index.html` and `mid-max.jpg` to the root of a GitHub repository, then enable GitHub Pages.

@@ -3,90 +3,236 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#ff5d8f" />
-  <title>Mid ❤️ Max | Valentine</title>
+  <meta name="theme-color" content="#ff477e" />
+  <meta name="description" content="ເວັບໄຊ Valentine ສຳລັບ Mid ຈາກ Max" />
+  <title>Mid ❤️ Max | ວັນແຫ່ງຄວາມຮັກ</title>
   <style>
     *{box-sizing:border-box}
-    :root{--pink:#ff5d8f;--deep:#c9184a;--soft:#fff0f5;--white:#fff;--ink:#3a2430}
-    body{margin:0;min-height:100vh;font-family:ui-rounded,"SF Pro Rounded","Noto Sans Lao",system-ui,-apple-system,sans-serif;background:radial-gradient(circle at top,#fff 0,#ffe5ef 34%,#ffc2d4 100%);color:var(--ink);overflow-x:hidden}
-    .hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-    .heart{position:absolute;bottom:-10vh;font-size:clamp(18px,3vw,34px);opacity:.65;animation:floatUp linear infinite;filter:drop-shadow(0 8px 12px rgba(201,24,74,.15))}
-    @keyframes floatUp{from{transform:translateY(0) rotate(0deg);opacity:0}10%{opacity:.7}to{transform:translateY(-120vh) rotate(35deg);opacity:0}}
-    main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:28px}
-    .card{width:min(860px,100%);background:rgba(255,255,255,.78);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.8);box-shadow:0 28px 80px rgba(170,20,70,.18);border-radius:32px;padding:clamp(28px,6vw,64px);text-align:center}
-    .photo{width:min(560px,100%);aspect-ratio:4/3;object-fit:cover;border-radius:24px;margin:18px auto 6px;display:block;border:5px solid #fff;box-shadow:0 18px 45px rgba(170,20,70,.18)}
-    .names{font-size:clamp(22px,4vw,34px);font-weight:900;color:var(--deep);margin:16px 0 2px}
-    .badge{display:inline-flex;gap:8px;align-items:center;background:#fff;border:1px solid #ffd3df;border-radius:999px;padding:9px 14px;font-weight:700;color:var(--deep);box-shadow:0 8px 22px rgba(201,24,74,.08)}
-    h1{font-size:clamp(42px,9vw,88px);line-height:.98;margin:24px 0 14px;letter-spacing:-.04em;color:var(--deep)}
-    .sub{font-size:clamp(18px,3vw,26px);line-height:1.6;margin:0 auto 28px;max-width:680px;color:#704253}
-    .envelope{font-size:82px;display:inline-block;animation:bob 2.2s ease-in-out infinite;filter:drop-shadow(0 16px 16px rgba(201,24,74,.18))}
-    @keyframes bob{50%{transform:translateY(-8px) rotate(-3deg)}}
-    .btn{border:0;border-radius:999px;padding:15px 24px;background:linear-gradient(135deg,var(--pink),var(--deep));color:white;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 14px 30px rgba(201,24,74,.28);transition:.22s transform,.22s box-shadow}
-    .btn:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 18px 34px rgba(201,24,74,.34)}
-    .message{max-height:0;overflow:hidden;opacity:0;transform:translateY(10px);transition:.6s ease;margin-top:0}
-    .message.open{max-height:420px;opacity:1;transform:translateY(0);margin-top:28px}
-    .love-note{background:linear-gradient(180deg,#fff,#fff8fb);border:1px solid #ffd7e3;border-radius:24px;padding:24px;text-align:left;line-height:1.9;font-size:18px;box-shadow:inset 0 1px 0 #fff}
-    .signature{text-align:right;margin-top:18px;color:var(--deep);font-weight:800}
-    .footer{margin-top:24px;font-size:14px;color:#9f7182}
-    .spark{position:fixed;font-size:24px;pointer-events:none;z-index:5;animation:pop .9s ease forwards}
-    @keyframes pop{0%{opacity:1;transform:scale(.4) translateY(0)}100%{opacity:0;transform:scale(1.6) translateY(-90px)}}
-    @media(max-width:560px){main{padding:16px}.card{border-radius:24px;padding:28px 20px}.envelope{font-size:66px}.love-note{font-size:16px;padding:20px}}
+    :root{
+      --rose:#ff477e;--deep:#c9184a;--wine:#8a1538;--blush:#fff0f5;
+      --soft:#ffd8e5;--cream:#fffafc;--gold:#ffd166;--ink:#4a2330;
+    }
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;min-height:100vh;font-family:"Noto Sans Lao","Phetsarath OT",ui-rounded,"SF Pro Rounded",system-ui,-apple-system,sans-serif;
+      color:var(--ink);overflow-x:hidden;
+      background:
+        radial-gradient(circle at 14% 15%,rgba(255,255,255,.96) 0 5%,transparent 22%),
+        radial-gradient(circle at 86% 8%,rgba(255,202,219,.62),transparent 25%),
+        radial-gradient(circle at 50% 100%,rgba(255,105,145,.28),transparent 33%),
+        linear-gradient(145deg,#fff8fb 0%,#ffe8f0 42%,#ffc6d9 100%);
+    }
+    body::before{
+      content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.34;
+      background-image:radial-gradient(rgba(255,71,126,.45) .7px,transparent .7px);
+      background-size:18px 18px;
+      mask-image:linear-gradient(to bottom,black,transparent 82%);
+    }
+    .aurora{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+    .blob{position:absolute;border-radius:50%;filter:blur(4px);opacity:.28;animation:drift 11s ease-in-out infinite alternate}
+    .blob.one{width:300px;height:300px;background:#ff8fab;left:-90px;top:12%}
+    .blob.two{width:360px;height:360px;background:#ffd6e0;right:-120px;top:42%;animation-delay:-4s}
+    @keyframes drift{to{transform:translate(48px,-24px) scale(1.14)}}
+
+    .hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}
+    .heart{position:absolute;bottom:-12vh;opacity:.72;animation:floatUp linear infinite;filter:drop-shadow(0 8px 12px rgba(201,24,74,.14))}
+    @keyframes floatUp{0%{transform:translateY(0) rotate(-10deg) scale(.75);opacity:0}8%{opacity:.72}55%{transform:translateY(-62vh) rotate(16deg) scale(1)}100%{transform:translateY(-120vh) rotate(38deg) scale(.85);opacity:0}}
+
+    main{position:relative;z-index:2;min-height:100vh;display:grid;place-items:center;padding:34px 18px 58px}
+    .card{
+      width:min(920px,100%);position:relative;overflow:hidden;text-align:center;
+      background:linear-gradient(160deg,rgba(255,255,255,.88),rgba(255,245,249,.70));
+      backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+      border:1px solid rgba(255,255,255,.92);border-radius:42px;
+      box-shadow:0 35px 90px rgba(151,25,68,.19),inset 0 1px 0 rgba(255,255,255,.95);
+      padding:clamp(26px,5.4vw,60px);
+    }
+    .card::before,.card::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;filter:blur(1px);pointer-events:none}
+    .card::before{left:-90px;top:-80px;background:radial-gradient(circle,#ffd1df,transparent 68%)}
+    .card::after{right:-90px;bottom:-80px;background:radial-gradient(circle,#ff9fbd,transparent 70%)}
+
+    .ribbon{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.76);border:1px solid #ffd4e0;color:var(--deep);font-weight:900;box-shadow:0 10px 25px rgba(201,24,74,.09);position:relative;z-index:2}
+    .tiny-heart{display:inline-block;animation:heartbeat 1.18s ease-in-out infinite}
+    @keyframes heartbeat{0%,100%{transform:scale(1)}35%{transform:scale(1.28)}55%{transform:scale(.95)}75%{transform:scale(1.17)}}
+
+    .hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:34px;align-items:center;margin-top:20px;position:relative;z-index:2}
+    .photo-wrap{position:relative;display:grid;place-items:center;min-height:460px}
+    .halo{position:absolute;width:min(96%,520px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(255,158,190,.30),rgba(255,214,227,.10) 53%,transparent 70%);animation:pulseHalo 3s ease-in-out infinite}
+    @keyframes pulseHalo{50%{transform:scale(1.06);opacity:.75}}
+    .heart-photo{width:min(100%,520px);filter:drop-shadow(0 24px 32px rgba(156,25,68,.22));animation:photoFloat 5s ease-in-out infinite;position:relative;z-index:2}
+    @keyframes photoFloat{50%{transform:translateY(-7px)}}
+    .heart-photo svg{display:block;width:100%;height:auto;overflow:visible}
+
+    .copy{text-align:left;position:relative;z-index:3}
+    .eyebrow{font-weight:900;color:#a73a5c;letter-spacing:.02em;margin-bottom:8px}
+    h1{font-size:clamp(40px,7vw,72px);line-height:1.12;margin:0 0 12px;color:var(--deep);letter-spacing:-.04em;text-wrap:balance}
+    .names{font-size:clamp(25px,4vw,38px);font-weight:1000;color:var(--wine);margin:6px 0 14px}
+    .sub{font-size:clamp(17px,2.5vw,21px);line-height:1.78;color:#714052;margin:0 0 22px}
+
+    .bear-scene{position:relative;height:220px;margin:4px auto 10px;display:grid;place-items:center;cursor:pointer;user-select:none}
+    .bear{width:190px;filter:drop-shadow(0 18px 18px rgba(113,59,36,.20));animation:bearFloat 2.7s ease-in-out infinite;transform-origin:50% 88%}
+    @keyframes bearFloat{0%,100%{transform:translateY(0) rotate(-1.5deg)}50%{transform:translateY(-10px) rotate(1.5deg)}}
+    .bear .arm-right{transform-box:fill-box;transform-origin:18% 18%;animation:wave 1.05s ease-in-out infinite alternate}
+    @keyframes wave{from{transform:rotate(2deg)}to{transform:rotate(-28deg)}}
+    .bear .eye{transform-box:fill-box;transform-origin:center;animation:blink 4.8s infinite}
+    @keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.08)}}
+    .bear-scene.wow .bear{animation:bearJump .58s ease 2}
+    @keyframes bearJump{50%{transform:translateY(-24px) rotate(4deg) scale(1.05)}}
+    .bear-heart{position:absolute;font-size:30px;animation:heartPop 1.5s ease-in-out infinite;filter:drop-shadow(0 6px 8px rgba(201,24,74,.18))}
+    .bear-heart.h1{left:22%;top:30px}.bear-heart.h2{right:21%;top:58px;animation-delay:-.6s;font-size:22px}.bear-heart.h3{right:31%;top:10px;animation-delay:-1s;font-size:18px}
+    @keyframes heartPop{0%,100%{transform:translateY(8px) scale(.8);opacity:.35}50%{transform:translateY(-7px) scale(1.18);opacity:1}}
+    .tap-note{font-size:13px;color:#a56c80;margin-top:-15px}
+
+    .btn{border:0;border-radius:999px;padding:15px 24px;background:linear-gradient(135deg,#ff6b98,#c9184a);color:#fff;font-size:17px;font-weight:900;cursor:pointer;box-shadow:0 14px 30px rgba(201,24,74,.29);transition:.24s transform,.24s box-shadow;display:inline-flex;align-items:center;gap:8px}
+    .btn:hover{transform:translateY(-3px) scale(1.025);box-shadow:0 18px 38px rgba(201,24,74,.35)}
+    .btn:active{transform:scale(.97)}
+
+    .message{max-height:0;overflow:hidden;opacity:0;transform:translateY(16px);transition:.72s cubic-bezier(.2,.8,.2,1);margin-top:0;position:relative;z-index:2}
+    .message.open{max-height:800px;opacity:1;transform:translateY(0);margin-top:30px}
+    .love-note{position:relative;background:linear-gradient(180deg,#fff,#fff8fb);border:1px solid #ffd0df;border-radius:28px;padding:28px;text-align:left;line-height:2;font-size:18px;box-shadow:0 18px 45px rgba(161,41,82,.10),inset 0 1px 0 #fff}
+    .love-note::before{content:"💗";position:absolute;right:20px;top:-21px;font-size:40px;filter:drop-shadow(0 8px 10px rgba(201,24,74,.18));animation:heartbeat 1.2s infinite}
+    .signature{text-align:right;margin-top:18px;color:var(--deep);font-weight:900;font-size:19px}
+    .forever{margin-top:22px;display:flex;justify-content:center;gap:9px;align-items:center;font-weight:900;color:#9a3656}
+    .footer{margin-top:28px;font-size:14px;color:#9f7182;position:relative;z-index:2}
+
+    .spark{position:fixed;font-size:25px;pointer-events:none;z-index:20;animation:pop .95s ease forwards}
+    @keyframes pop{0%{opacity:1;transform:scale(.45) translateY(0) rotate(0)}100%{opacity:0;transform:scale(1.65) translateY(-105px) rotate(26deg)}}
+
+    @media(max-width:780px){
+      .card{border-radius:30px;padding:26px 18px 34px}
+      .hero{grid-template-columns:1fr;gap:8px}
+      .photo-wrap{min-height:auto}.heart-photo{width:min(100%,460px)}
+      .copy{text-align:center}.sub{max-width:600px;margin-left:auto;margin-right:auto}
+      .bear-scene{height:200px}.bear{width:170px}
+    }
+    @media(max-width:480px){
+      main{padding:16px 10px 34px}.card{border-radius:24px}
+      .ribbon{font-size:13px;padding:8px 12px}.love-note{font-size:16px;padding:22px 18px}
+      .bear-scene{height:180px}.bear{width:150px}.tap-note{font-size:12px}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
   </style>
 </head>
 <body>
-  <div class="hearts" id="hearts"></div>
+  <div class="aurora"><div class="blob one"></div><div class="blob two"></div></div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
   <main>
     <section class="card">
-      <div class="badge">💗 14 ກຸມພາ · ວັນແຫ່ງຄວາມຮັກ</div>
-      <img class="photo" src="mid-max.jpg" alt="Mid ແລະ Max">
-      <div class="names">Mid ❤️ Max</div>
-      <div class="envelope">💌</div>
-      <h1>Happy Valentine</h1>
-      <p class="sub">ມີບາງຄຳທີ່ Max ຢາກບອກ Mid ມາດົນແລ້ວ… ມື້ນີ້ຈຶ່ງຕັ້ງໃຈເຮັດເວັບນ້ອຍໆນີ້ໃຫ້ Mid ໂດຍສະເພາະ ❤️</p>
-      <button class="btn" id="openBtn">ເປີດອ່ານຂໍ້ຄວາມຮັກ 💖</button>
-      <div class="message" id="message">
-        <div class="love-note">
-          ຂອບໃຈ Mid ທີ່ເຂົ້າມາເປັນຮອຍຍິ້ມ ເປັນຄວາມສະບາຍໃຈ ແລະ ເຮັດໃຫ້ມື້ທຳມະດາຂອງ Max ມີຄວາມໝາຍຫຼາຍຂຶ້ນ.
-          <br><br>
-          ບໍ່ວ່າຈະເປັນວັນ Valentine ຫຼື ມື້ໃດໆ Max ກໍຢາກໃຫ້ Mid ຮູ້ວ່າ Max ດີໃຈສະເໝີທີ່ມີ Mid ຢູ່ໃນຊີວິດ ແລະ ຢາກເກັບທຸກຊ່ວງເວລາດີໆຂອງເຮົາໄວ້ໃຫ້ດົນທີ່ສຸດ.
-          <br><br>
-          <strong>ຮັກ Mid ນະ ❤️</strong>
-          <div class="signature">— ຈາກ Max 💌</div>
+      <div class="ribbon"><span class="tiny-heart">💗</span> 14 ກຸມພາ · ວັນແຫ່ງຄວາມຮັກ</div>
+
+      <div class="hero">
+        <div class="photo-wrap">
+          <div class="halo"></div>
+          <div class="heart-photo" aria-label="ຮູບ Mid ແລະ Max">
+            <svg viewBox="0 0 600 560" role="img" aria-labelledby="photoTitle">
+              <title id="photoTitle">Mid ແລະ Max</title>
+              <defs>
+                <clipPath id="heartClip">
+                  <path d="M300 525 C270 493 72 353 52 192 C38 82 114 24 198 38 C248 46 281 78 300 111 C319 78 352 46 402 38 C486 24 562 82 548 192 C528 353 330 493 300 525Z"/>
+                </clipPath>
+                <linearGradient id="heartStroke" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fff"/><stop offset=".28" stop-color="#ffbdd2"/><stop offset=".62" stop-color="#ff477e"/><stop offset="1" stop-color="#c9184a"/>
+                </linearGradient>
+                <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+              </defs>
+              <path d="M300 525 C270 493 72 353 52 192 C38 82 114 24 198 38 C248 46 281 78 300 111 C319 78 352 46 402 38 C486 24 562 82 548 192 C528 353 330 493 300 525Z" fill="#ffb6cc" opacity=".36" filter="url(#glow)"/>
+              <image href="mid-max.jpg" x="26" y="16" width="548" height="530" preserveAspectRatio="xMidYMid slice" clip-path="url(#heartClip)"/>
+              <path d="M300 525 C270 493 72 353 52 192 C38 82 114 24 198 38 C248 46 281 78 300 111 C319 78 352 46 402 38 C486 24 562 82 548 192 C528 353 330 493 300 525Z" fill="none" stroke="url(#heartStroke)" stroke-width="18" stroke-linejoin="round"/>
+              <path d="M300 516 C273 486 84 348 64 192 C51 92 118 41 196 53 C246 61 282 94 300 130 C318 94 354 61 404 53 C482 41 549 92 536 192 C516 348 327 486 300 516Z" fill="none" stroke="#fff" stroke-opacity=".82" stroke-width="4"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="copy">
+          <div class="eyebrow">ຂໍ້ຄວາມນ້ອຍໆ ຈາກຫົວໃຈຂອງ Max</div>
+          <h1>ສຸກສັນວັນແຫ່ງຄວາມຮັກ</h1>
+          <div class="names">Mid ❤️ Max</div>
+          <p class="sub">ສຳລັບ Max ແລ້ວ ຄວາມຮັກບໍ່ໄດ້ມີຄວາມໝາຍພຽງແຕ່ໃນວັນທີ 14 ກຸມພາ… ແຕ່ແມ່ນທຸກມື້ທີ່ມີ Mid ຢູ່ຂ້າງໆ. 💕</p>
+
+          <div class="bear-scene" id="bearScene" title="ແຕະຫານ້ອຍໄດ້ເລີຍ">
+            <span class="bear-heart h1">💖</span><span class="bear-heart h2">💕</span><span class="bear-heart h3">💗</span>
+            <svg class="bear" viewBox="0 0 240 240" aria-label="ຕຸກກະຕາຫມີທີ່ຂະຫຍັບໄດ້" role="img">
+              <ellipse cx="120" cy="217" rx="60" ry="12" fill="#8d5a3b" opacity=".14"/>
+              <circle cx="69" cy="58" r="29" fill="#9b6544"/><circle cx="171" cy="58" r="29" fill="#9b6544"/>
+              <circle cx="69" cy="58" r="17" fill="#d7a77d"/><circle cx="171" cy="58" r="17" fill="#d7a77d"/>
+              <ellipse cx="120" cy="146" rx="67" ry="70" fill="#a96f49"/>
+              <circle cx="120" cy="91" r="65" fill="#ad744e"/>
+              <ellipse cx="120" cy="113" rx="38" ry="30" fill="#e7c39e"/>
+              <ellipse cx="120" cy="103" rx="12" ry="9" fill="#5b3525"/>
+              <path d="M120 112 Q108 124 96 117 M120 112 Q132 124 144 117" fill="none" stroke="#5b3525" stroke-width="5" stroke-linecap="round"/>
+              <ellipse class="eye" cx="94" cy="86" rx="7" ry="9" fill="#3b261e"/><ellipse class="eye" cx="146" cy="86" rx="7" ry="9" fill="#3b261e"/>
+              <circle cx="92" cy="82" r="2" fill="#fff"/><circle cx="144" cy="82" r="2" fill="#fff"/>
+              <ellipse cx="79" cy="111" rx="12" ry="7" fill="#d87679" opacity=".46"/><ellipse cx="161" cy="111" rx="12" ry="7" fill="#d87679" opacity=".46"/>
+              <g class="arm-left"><ellipse cx="66" cy="159" rx="22" ry="43" fill="#9d6745" transform="rotate(26 66 159)"/></g>
+              <g class="arm-right"><ellipse cx="187" cy="146" rx="22" ry="45" fill="#9d6745" transform="rotate(-42 187 146)"/><ellipse cx="205" cy="115" rx="18" ry="18" fill="#d8a880"/></g>
+              <ellipse cx="89" cy="204" rx="31" ry="23" fill="#9d6745"/><ellipse cx="151" cy="204" rx="31" ry="23" fill="#9d6745"/>
+              <path d="M120 145 C91 117 56 147 68 178 C79 205 120 221 120 221 C120 221 161 205 172 178 C184 147 149 117 120 145Z" fill="#ff477e"/>
+              <path d="M120 155 C99 136 76 153 83 173 C91 190 120 203 120 203 C120 203 149 190 157 173 C164 153 141 136 120 155Z" fill="#ff8fab" opacity=".74"/>
+              <text x="120" y="184" text-anchor="middle" font-size="21" font-weight="900" fill="#fff" font-family="system-ui">M ♥ M</text>
+            </svg>
+          </div>
+          <div class="tap-note">ແຕະຕຸກກະຕາຫມີແລ້ວຈະມີຫົວໃຈອອກມາ 💗</div>
+
+          <button class="btn" id="openBtn">ເປີດຈົດໝາຍຈາກຫົວໃຈ 💌</button>
         </div>
       </div>
-      <div class="footer">ເຮັດດ້ວຍ ❤️ ສຳລັບ Mid ໂດຍສະເພາະ</div>
+
+      <div class="message" id="message">
+        <div class="love-note">
+          Mid ຮູ້ບໍ… ທຸກໆຊ່ວງເວລາທີ່ເຮົາໄດ້ຢູ່ນຳກັນ ມັນຄ່ອຍໆກາຍເປັນຄວາມຊົງຈຳທີ່ພິເສດສຳລັບ Max. ຂອບໃຈ Mid ທີ່ເຂົ້າມາເຮັດໃຫ້ມື້ທຳມະດາມີຮອຍຍິ້ມ ແລະ ເຮັດໃຫ້ຫົວໃຈດວງນີ້ອົບອຸ່ນຂຶ້ນ.
+          <br><br>
+          Max ອາດຈະບໍ່ເກັ່ງໃນການເວົ້າຄຳຫວານໆທຸກມື້ ແຕ່ຢາກໃຫ້ Mid ຮູ້ວ່າ ການມີ Mid ຢູ່ໃນຊີວິດແມ່ນສິ່ງທີ່ Max ໃຫ້ຄວາມສຳຄັນຫຼາຍ. ຢາກຈັບມືກັນ ຍິ້ມໃຫ້ກັນ ແລະ ສ້າງຄວາມຊົງຈຳດີໆໄປນຳກັນອີກຫຼາຍໆ.
+          <br><br>
+          <strong>ສຸກສັນວັນແຫ່ງຄວາມຮັກນະ Mid ❤️ Max ຮັກ Mid.</strong>
+          <div class="signature">— ຈາກ Max 💌</div>
+        </div>
+        <div class="forever"><span class="tiny-heart">❤️</span> ຂໍໃຫ້ທຸກມື້ຂອງເຮົາຍັງມີຮອຍຍິ້ມແບບນີ້ສະເໝີ <span class="tiny-heart">❤️</span></div>
+      </div>
+
+      <div class="footer">ເຮັດດ້ວຍຄວາມຮັກ ❤️ ສຳລັບ Mid ໂດຍສະເພາະ</div>
     </section>
   </main>
 
   <script>
     const hearts = document.getElementById('hearts');
-    const symbols = ['❤','💗','💖','💕','💘'];
-    for (let i=0;i<22;i++){
+    const symbols = ['❤','💗','💖','💕','💘','🌸'];
+    for (let i=0;i<30;i++){
       const h=document.createElement('span');
       h.className='heart';
       h.textContent=symbols[Math.floor(Math.random()*symbols.length)];
       h.style.left=Math.random()*100+'vw';
-      h.style.animationDuration=(7+Math.random()*8)+'s';
-      h.style.animationDelay=(-Math.random()*12)+'s';
+      h.style.fontSize=(15+Math.random()*22)+'px';
+      h.style.animationDuration=(8+Math.random()*9)+'s';
+      h.style.animationDelay=(-Math.random()*15)+'s';
       hearts.appendChild(h);
     }
 
     const btn=document.getElementById('openBtn');
     const msg=document.getElementById('message');
+    const bear=document.getElementById('bearScene');
+
     btn.addEventListener('click',(e)=>{
       msg.classList.toggle('open');
-      btn.textContent=msg.classList.contains('open')?'ເກັບຂໍ້ຄວາມນີ້ໄວ້ໃນໃຈ 💞':'ເປີດອ່ານຂໍ້ຄວາມຮັກ 💖';
-      if(msg.classList.contains('open')) burst(e.clientX || innerWidth/2,e.clientY || innerHeight/2);
+      const opened=msg.classList.contains('open');
+      btn.innerHTML=opened?'ເກັບຈົດໝາຍນີ້ໄວ້ໃນຫົວໃຈ 💞':'ເປີດຈົດໝາຍຈາກຫົວໃຈ 💌';
+      if(opened){burst(e.clientX || innerWidth/2,e.clientY || innerHeight/2,22);setTimeout(()=>msg.scrollIntoView({behavior:'smooth',block:'nearest'}),230)}
     });
 
-    function burst(x,y){
-      for(let i=0;i<14;i++){
+    bear.addEventListener('click',(e)=>{
+      bear.classList.remove('wow'); void bear.offsetWidth; bear.classList.add('wow');
+      burst(e.clientX || innerWidth/2,e.clientY || innerHeight/2,18);
+      setTimeout(()=>bear.classList.remove('wow'),1300);
+    });
+
+    function burst(x,y,count=14){
+      for(let i=0;i<count;i++){
         const s=document.createElement('span');
-        s.className='spark'; s.textContent=symbols[Math.floor(Math.random()*symbols.length)];
-        s.style.left=(x+(Math.random()*140-70))+'px';
-        s.style.top=(y+(Math.random()*50-25))+'px';
-        s.style.animationDelay=(Math.random()*.2)+'s';
-        document.body.appendChild(s); setTimeout(()=>s.remove(),1100);
+        s.className='spark'; s.textContent=symbols[Math.floor(Math.random()*5)];
+        s.style.left=(x+(Math.random()*170-85))+'px';
+        s.style.top=(y+(Math.random()*60-30))+'px';
+        s.style.animationDelay=(Math.random()*.18)+'s';
+        document.body.appendChild(s); setTimeout(()=>s.remove(),1150);
       }
     }
   </script>
