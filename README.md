@@ -1,11 +1,5 @@
-# Valentine Mid ❤️ Max V1.2.0
+# Valentine Mid-Max V1.4.0 – Approved 3D Design
 
-GitHub Pages ready.
+This version uses the approved romantic 3D Valentine design and keeps the interactive Lao-language website.
 
-- ຮູບຄູ່ກອບຮູບຫົວໃຈ
-- ດີໄຊນ໌ Romantic ແບບ Responsive
-- ຕຸກກະຕາຫມີ Animation: ລອຍ, ໂບກມື, ກະພິບຕາ, ແຕະແລ້ວກະໂດດ
-- ຫົວໃຈລອຍ + ເອັບເຟັກຫົວໃຈເມື່ອກົດ
-- ຂໍ້ຄວາມເວັບເປັນພາສາລາວ
-
-Upload `index.html` and `mid-max.jpg` to the root of a GitHub repository, then enable GitHub Pages.
+Upload all files to the GitHub repository root, then enable GitHub Pages from `main` / root.
